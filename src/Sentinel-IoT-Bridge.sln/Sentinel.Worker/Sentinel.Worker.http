@@ -1,0 +1,6 @@
+@Sentinel.Worker_HostAddress = http://localhost:5194
+
+GET {{Sentinel.Worker_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
