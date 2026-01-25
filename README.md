@@ -84,3 +84,6 @@ The core of your solution relies on **decoupling**. Instead of a direct pipe whe
     
 *   The **.NET Worker** will use the `client.crt` and `client.key` if you decide to enforce mutual TLS (mTLS), or just the `ca.crt` for a standard encrypted connection.
 
+### Infrastructure Notes
+
+* The broker is configured to support secure MQTT communication over TLS with mutual TLS (mTLS), leveraging a private Certificate Authority and X.509 certificates.
